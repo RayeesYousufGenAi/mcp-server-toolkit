@@ -1,0 +1,11 @@
+{
+  "name": "mcp-server-toolkit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Lightweight JSON-RPC 2.0 Model Context Protocol (MCP) tool registry and dispatcher.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Rayees Yousuf",
+  "license": "MIT"
+}
